@@ -1,29 +1,29 @@
 body {
+    background-color: white;
     font-family: Arial, sans-serif;
-    margin: 20px;
-    background-color: #f797bc;
     text-align: center;
     text-align: justify;
-} 
-h1 {
-    font-family: Ageo, sans-serif;
-    margin-top: 0;
-    text-align: center;
+    margin: 0;
+    padding: 20px;
+    color: #000000;
 }
-p{
-    font-size: 16px;
-    line-height: 1.5;
-} 
-a {
-    font-weight: bold;
-    font-family:'Times New Roman', Times, serif;
-    text-align: left;
+h1 {
+    color: black;
+    font-size: 40px;
+}
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    align: center;
+    align: justify;
+}
+li {
+    color: black;
+    text-decoration: none;
 }
 img {
-    width: 100%;
+    max-width: 100%;
     height: auto;
-    object-fit: cover;
-    border-radius: 10px;
-    display: block;
-    margin: 0 auto;
+    margin-bottom: 20px;
+    align-items: center;
 }
